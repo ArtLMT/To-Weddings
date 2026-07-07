@@ -2,7 +2,7 @@ import { compareRows } from "@/data/payment";
 
 export function ComparisonTable() {
   return (
-    <div className="mb-8 rounded-[18px] border border-border bg-white px-[34px] py-[30px]">
+    <div className="mb-8 rounded-[18px] border border-border bg-white px-5 md:px-[34px] py-[30px]">
       <h3 className="mb-5 font-serif text-2xl font-semibold text-ink">
         Quick comparison
       </h3>

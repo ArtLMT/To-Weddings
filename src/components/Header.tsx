@@ -41,7 +41,7 @@ export function Header({
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-cream/85 backdrop-blur-md">
       <div
-        className={`mx-auto flex items-center justify-between gap-8 px-10 py-4 ${
+        className={`mx-auto flex items-center justify-between gap-4 md:gap-8 px-4 md:px-10 py-4 ${
           variant === "app" ? "max-w-[1240px]" : "max-w-[1180px]"
         }`}
       >
@@ -49,7 +49,7 @@ export function Header({
 
         {variant === "marketing" ? (
           <>
-            <nav className="flex items-center gap-[34px] text-[15px] text-text-secondary">
+            <nav className="hidden md:flex items-center gap-[34px] text-[15px] text-text-secondary">
               {NAV_LINKS.map((link) => (
                 <Link
                   key={link.href}

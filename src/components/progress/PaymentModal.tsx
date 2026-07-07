@@ -35,7 +35,7 @@ export function PaymentModal({
       aria-modal="true"
       className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/50 px-4 py-8"
     >
-      <div className="w-full max-w-[460px] rounded-2xl bg-white p-7 shadow-[0_30px_80px_-20px_rgba(43,31,27,0.45)]">
+      <div className="w-full max-w-[460px] rounded-2xl bg-white p-5 md:p-7 shadow-[0_30px_80px_-20px_rgba(43,31,27,0.45)]">
         {step === "review" ? (
           <>
             <h3 className="mb-1 font-serif text-2xl font-semibold text-ink">

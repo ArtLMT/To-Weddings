@@ -21,25 +21,25 @@ const MILESTONE_STYLES = {
 
 export function Hero() {
   return (
-    <section className="mx-auto grid max-w-[1180px] grid-cols-[1.05fr_1fr] items-center gap-16 px-10 pb-16 pt-[76px]">
+    <section className="mx-auto grid max-w-[1180px] grid-cols-1 md:grid-cols-[1.05fr_1fr] items-center gap-10 md:gap-16 px-4 md:px-10 pb-16 pt-10 md:pt-[76px]">
       <div>
         <div className="mb-[26px] inline-flex items-center gap-2 rounded-full bg-blush px-3.5 py-1.5 text-[13px] font-semibold text-maroon-hover">
           <span className="h-1.5 w-1.5 rounded-full bg-maroon" />
           Transparent · Every milestone · Every penny
         </div>
-        <h1 className="mb-[22px] font-serif text-[58px] font-semibold leading-[1.08] tracking-[-0.5px] text-ink">
+        <h1 className="mb-[22px] font-serif text-[42px] md:text-[58px] font-semibold leading-[1.08] tracking-[-0.5px] text-ink">
           Wedding transparent down to every penny, clear step by step
         </h1>
         <p className="mb-[34px] max-w-[520px] text-[19px] leading-relaxed text-text-secondary">
           Wedding experience management platform — track progress and cost in real time.
         </p>
-          <div className="group flex items-center gap-3.5">
+          <div className="group flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               {/* BUTTON 1 */}
               <Link
                   href="/progress"
                   className="
                   border border-transparent
-                  rounded-[11px] bg-maroon px-[30px] py-[15px] text-base font-semibold text-white
+                  rounded-[11px] bg-maroon px-[30px] py-[15px] text-base font-semibold text-white text-center
                   shadow-[0_8px_22px_rgba(89,23,7,0.35)]
                   transition-all duration-300
                   hover:text-white
@@ -58,7 +58,7 @@ export function Hero() {
                   href="#cachhoatdong"
                   className="
                   btn-2
-                  rounded-[11px] border border-maroon bg-white px-7 py-[15px] text-base font-semibold text-maroon
+                  rounded-[11px] border border-maroon bg-white px-7 py-[15px] text-base font-semibold text-maroon text-center
                   transition-all duration-300
                   hover:bg-maroon
                   hover:text-white

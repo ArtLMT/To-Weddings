@@ -34,7 +34,7 @@ export function MilestoneDetail({
 
   return (
     <div className="flex flex-col gap-[22px]">
-      <div className="rounded-[18px] border border-border bg-white px-[34px] py-8 shadow-[0_10px_30px_-22px_rgba(60,40,50,0.22)]">
+      <div className="rounded-[18px] border border-border bg-white px-5 md:px-[34px] py-8 shadow-[0_10px_30px_-22px_rgba(60,40,50,0.22)]">
         <div className="mb-2 flex items-start justify-between gap-5">
           <h2 className="font-serif text-[30px] font-semibold text-ink">
             {m.name}

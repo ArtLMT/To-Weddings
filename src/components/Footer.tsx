@@ -3,7 +3,7 @@ import Link from "next/link";
 export function Footer() {
   return (
     <footer className="bg-ink text-cream-on-dark">
-      <div className="mx-auto grid max-w-[1180px] grid-cols-[1.4fr_1fr_1fr] gap-10 px-10 pb-10 pt-14">
+      <div className="mx-auto grid max-w-[1180px] grid-cols-1 md:grid-cols-[1.4fr_1fr_1fr] gap-10 px-4 md:px-10 pb-10 pt-14">
         <div>
           <div className="mb-4 flex items-center gap-2.5">
             <span className="font-serif text-[22px] font-semibold text-white">
@@ -41,7 +41,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-dark-border px-10 py-5 text-center text-[13px] text-text-muted">
+      <div className="border-t border-dark-border px-4 md:px-10 py-5 text-center text-[13px] text-text-muted">
         © 2026 To Wedding. Transparent down to every penny, clear step by step.
       </div>
     </footer>

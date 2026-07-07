@@ -20,7 +20,7 @@ export function OverviewCard({ progressPct, paidTotal, total }: OverviewCardProp
   const paidPct = (animatedPaid / total) * 100;
 
   return (
-    <div className="mb-[26px] rounded-[18px] border border-border bg-white px-[34px] py-8 shadow-[0_10px_30px_-20px_rgba(60,40,50,0.25)]">
+    <div className="mb-[26px] rounded-[18px] border border-border bg-white px-5 md:px-[34px] py-8 shadow-[0_10px_30px_-20px_rgba(60,40,50,0.25)]">
       <div className="mb-[30px] flex flex-wrap items-start justify-between gap-6">
         <div>
           <div className="mb-1.5 flex items-center gap-3.5">
@@ -34,7 +34,7 @@ export function OverviewCard({ progressPct, paidTotal, total }: OverviewCardProp
           <div className="text-[15px] text-text-muted">{WEDDING_DATE}</div>
         </div>
       </div>
-      <div className="grid grid-cols-2 gap-9">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-9">
         <div>
           <div className="mb-[11px] flex items-baseline justify-between">
             <span className="text-sm font-medium text-text-secondary">

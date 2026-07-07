@@ -20,13 +20,13 @@ export default function PaymentPage() {
     <div className="min-h-screen bg-cream pb-24">
       <Header variant="marketing" />
 
-      <div className="mx-auto max-w-[1180px] px-10 pt-11">
+      <div className="mx-auto max-w-[1180px] px-4 md:px-10 pt-11">
         <div className="mb-11 text-center">
           <div className="mb-[22px] inline-flex items-center gap-2 rounded-full bg-blush px-[15px] py-1.5 text-[13px] font-semibold text-maroon-hover">
             <span className="h-1.5 w-1.5 rounded-full bg-maroon" />
             Step 2/3 — Choose payment method
           </div>
-          <h1 className="mb-4 font-serif text-[48px] font-semibold leading-[1.1] tracking-[-0.4px] text-ink">
+          <h1 className="mb-4 font-serif text-[36px] md:text-[48px] font-semibold leading-[1.1] tracking-[-0.4px] text-ink">
             Choose the payment method that suits you
           </h1>
           <p className="mx-auto mb-6 max-w-[600px] text-lg leading-relaxed text-text-secondary">
@@ -45,7 +45,7 @@ export default function PaymentPage() {
           </div>
         </div>
 
-        <div className="mb-10 grid grid-cols-2 items-start gap-6">
+        <div className="mb-10 grid grid-cols-1 md:grid-cols-2 items-start gap-6">
           <PaymentOptionCard
               selected={choice === "full"}
             onSelect={() => setChoice("full")}

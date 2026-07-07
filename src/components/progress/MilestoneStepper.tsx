@@ -20,7 +20,7 @@ export function MilestoneStepper({
   onSelect,
 }: MilestoneStepperProps) {
   return (
-    <div className="rounded-[18px] border border-border bg-white px-[26px] py-7">
+    <div className="rounded-[18px] border border-border bg-white px-5 md:px-[26px] py-7">
       <h2 className="mb-[22px] font-serif text-[22px] font-semibold text-ink">
         Milestones
       </h2>

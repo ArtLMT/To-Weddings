@@ -3,7 +3,7 @@ import { solutions } from "@/data/home";
 export function Solutions() {
   return (
     <section className="bg-ink text-white">
-      <div className="mx-auto max-w-[1180px] px-10 py-[76px]">
+      <div className="mx-auto max-w-[1180px] px-4 md:px-10 py-[76px]">
         <div className="mb-12 text-center">
           <div className="mb-3 text-sm font-semibold uppercase tracking-[1.5px] text-gold">
             To Wedding Solutions
@@ -12,7 +12,7 @@ export function Solutions() {
             We solve every worry
           </h2>
         </div>
-        <div className="grid grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {solutions.map((s) => (
             <div
               key={s.title}

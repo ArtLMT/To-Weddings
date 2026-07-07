@@ -117,14 +117,14 @@ export function ProgressDashboard() {
   const paidTotal = computePaidTotal(milestones);
 
   return (
-    <div className="mx-auto max-w-[1240px] px-10 pb-16 pt-8">
+    <div className="mx-auto max-w-[1240px] px-4 md:px-10 pb-16 pt-8">
       <OverviewCard
         progressPct={progressPct}
         paidTotal={paidTotal}
         total={WEDDING_TOTAL}
       />
 
-      <div className="grid grid-cols-[355px_1fr] items-start gap-[26px]">
+      <div className="grid grid-cols-1 md:grid-cols-[355px_1fr] items-start gap-6 md:gap-[26px]">
         <MilestoneStepper
           milestones={milestones}
           selectedId={selected.id}

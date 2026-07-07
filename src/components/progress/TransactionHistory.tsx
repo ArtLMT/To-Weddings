@@ -15,7 +15,7 @@ export function TransactionHistory({
   );
 
   return (
-    <div className="mt-[26px] rounded-[18px] border border-border bg-white px-[34px] py-8">
+    <div className="mt-[26px] rounded-[18px] border border-border bg-white px-5 md:px-[34px] py-8">
       <h2 className="mb-[22px] font-serif text-[26px] font-semibold text-ink">
         Transaction History
       </h2>
