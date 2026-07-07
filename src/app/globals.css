@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: theme("colors.maroon");
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: theme("colors.maroon-hover");
+  }
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
