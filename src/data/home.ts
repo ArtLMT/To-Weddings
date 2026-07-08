@@ -1,3 +1,5 @@
+import { formatMoney } from "@/lib/format";
+
 export const pains = [
   {
     icon: "📈",
@@ -67,7 +69,7 @@ export const heroPreview = {
     {
       state: "upcoming" as const,
       label: "Production & decor",
-      status: "36,000,000 VND",
+      status: formatMoney(36_000_000),
     },
   ],
 };

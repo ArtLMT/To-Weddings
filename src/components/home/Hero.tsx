@@ -28,10 +28,10 @@ export function Hero() {
           Transparent · Every milestone · Every penny
         </div>
         <h1 className="mb-[22px] font-serif text-[42px] md:text-[58px] font-semibold leading-[1.08] tracking-[-0.5px] text-ink">
-          Wedding transparent down to every penny, clear step by step
+          Breathtaking Wedding Spaces, Brought to Life
         </h1>
         <p className="mb-[34px] max-w-[520px] text-[19px] leading-relaxed text-text-secondary">
-          Wedding experience management platform — track progress and cost in real time.
+          Experience the wedding of your dreams with complete peace of mind. We provide stunning decorations managed through a transparent, step-by-step dashboard down to every penny.
         </p>
           <div className="group flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               {/* BUTTON 1 */}
@@ -70,89 +70,71 @@ export function Hero() {
           </div>
       </div>
 
-      <div className="rotate-[0.4deg] rounded-[18px] border border-border bg-white p-[22px] shadow-[0_24px_60px_-24px_rgba(60,40,50,0.28)]">
-        <div className="mb-[18px] flex items-center justify-between">
-          <div>
-            <div className="font-serif text-[21px] font-semibold">
-              {heroPreview.couple}
-            </div>
-            <div className="mt-0.5 text-xs text-text-muted">
-              {heroPreview.date}
-            </div>
-          </div>
-          <div className="rounded-full bg-gold px-3 py-1.5 text-xs font-bold text-ink">
-            {heroPreview.daysLeft}
-          </div>
-        </div>
+      <div className="relative h-full min-h-[500px] w-full rounded-2xl overflow-hidden">
+        {/* Beautiful Hero Image */}
+        <img
+          src="https://plus.unsplash.com/premium_photo-1673897888993-a1db844c2ca1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Elegant wedding floral decoration"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/40 to-transparent" />
 
-        <div className="mb-5 flex flex-col gap-3.5">
-          <div>
-            <div className="mb-[7px] flex justify-between text-xs">
-              <span className="text-text-secondary">Completion progress</span>
-              <span className="tnum font-bold">
-                {heroPreview.progressPct}%
-              </span>
-            </div>
-            <div className="h-2 overflow-hidden rounded-full bg-border">
-              <div
-                className="h-full rounded-full bg-maroon"
-                style={{ width: `${heroPreview.progressPct}%` }}
-              />
-            </div>
-          </div>
-          <div>
-            <div className="mb-[7px] flex justify-between text-xs">
-              <span className="text-text-secondary">Paid</span>
-              <span className="tnum font-bold">{heroPreview.paidPct}%</span>
-            </div>
-            <div className="h-2 overflow-hidden rounded-full bg-border">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-gold to-maroon"
-                style={{ width: `${heroPreview.paidPct}%` }}
-              />
-            </div>
-          </div>
-        </div>
+        {/* Dashboard Preview Card floating on top */}
+      {/*  <div className="absolute bottom-6 left-6 right-6 lg:left-auto lg:right-[-20px] lg:bottom-[-20px] lg:w-[380px] rotate-[0.4deg] rounded-[18px] border border-border bg-white/95 backdrop-blur-sm p-[22px] shadow-[0_24px_60px_-24px_rgba(60,40,50,0.28)]">*/}
+      {/*    <div className="mb-[18px] flex items-center justify-between">*/}
+      {/*      <div>*/}
+      {/*        <div className="font-serif text-[21px] font-semibold">*/}
+      {/*          {heroPreview.couple}*/}
+      {/*        </div>*/}
+      {/*        <div className="mt-0.5 text-xs text-text-muted">*/}
+      {/*          {heroPreview.date}*/}
+      {/*        </div>*/}
+      {/*      </div>*/}
+      {/*      <div className="rounded-full bg-gold px-3 py-1.5 text-xs font-bold text-ink">*/}
+      {/*        {heroPreview.daysLeft}*/}
+      {/*      </div>*/}
+      {/*    </div>*/}
 
-        <div className="flex flex-col gap-[9px]">
-          {heroPreview.milestones.map((m) => {
-            const s = MILESTONE_STYLES[m.state];
-            return (
-              <div
-                key={m.label}
-                className={`flex items-center gap-[11px] rounded-[11px] border px-3.5 py-[11px] ${s.wrap}`}
-              >
-                <span
-                  className={`flex h-5 w-5 items-center justify-center rounded-full text-xs ${s.dot}`}
-                >
-                  {s.mark}
-                </span>
-                <span
-                  className={`flex-1 text-[13px] ${
-                    m.state === "upcoming"
-                      ? "text-text-muted"
-                      : m.state === "active"
-                        ? "font-semibold"
-                        : ""
-                  }`}
-                >
-                  {m.label}
-                </span>
-                <span
-                  className={`tnum text-xs font-semibold ${
-                    m.state === "done"
-                      ? "text-success"
-                      : m.state === "active"
-                        ? "text-warning"
-                        : "text-text-muted"
-                  }`}
-                >
-                  {m.status}
-                </span>
-              </div>
-            );
-          })}
-        </div>
+      {/*  <div className="flex flex-col gap-[9px]">*/}
+      {/*    {heroPreview.milestones.map((m) => {*/}
+      {/*      const s = MILESTONE_STYLES[m.state];*/}
+      {/*      return (*/}
+      {/*        <div*/}
+      {/*          key={m.label}*/}
+      {/*          className={`flex items-center gap-[11px] rounded-[11px] border px-3.5 py-[11px] ${s.wrap}`}*/}
+      {/*        >*/}
+      {/*          <span*/}
+      {/*            className={`flex h-5 w-5 items-center justify-center rounded-full text-xs ${s.dot}`}*/}
+      {/*          >*/}
+      {/*            {s.mark}*/}
+      {/*          </span>*/}
+      {/*          <span*/}
+      {/*            className={`flex-1 text-[13px] ${*/}
+      {/*              m.state === "upcoming"*/}
+      {/*                ? "text-text-muted"*/}
+      {/*                : m.state === "active"*/}
+      {/*                  ? "font-semibold"*/}
+      {/*                  : ""*/}
+      {/*            }`}*/}
+      {/*          >*/}
+      {/*            {m.label}*/}
+      {/*          </span>*/}
+      {/*          <span*/}
+      {/*            className={`tnum text-xs font-semibold ${*/}
+      {/*              m.state === "done"*/}
+      {/*                ? "text-success"*/}
+      {/*                : m.state === "active"*/}
+      {/*                  ? "text-warning"*/}
+      {/*                  : "text-text-muted"*/}
+      {/*            }`}*/}
+      {/*          >*/}
+      {/*            {m.status}*/}
+      {/*          </span>*/}
+      {/*        </div>*/}
+      {/*      );*/}
+      {/*    })}*/}
+      {/*  </div>*/}
+      {/*</div>*/}
       </div>
     </section>
   );

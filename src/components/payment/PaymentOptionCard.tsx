@@ -53,16 +53,19 @@ export function PaymentOptionCard({
         {selected ? "✓" : ""}
       </div>
 
-      <div className="mb-[22px] flex h-[52px] w-[52px] items-center justify-center rounded-[13px] bg-blush text-2xl">
-        {icon}
+      <div className="mb-5 flex items-center gap-4">
+          <div className=" flex h-[52px] w-[52px] items-center justify-center rounded-[13px] bg-blush text-2xl">
+              {icon}
+          </div>
+          <h2 className=" font-serif text-[28px] font-semibold text-ink">
+              {title}
+          </h2>
       </div>
-      <h2 className="mb-1.5 font-serif text-[28px] font-semibold text-ink">
-        {title}
-      </h2>
+
       <div className="mb-5 text-[15px] text-text-muted">{subtitle}</div>
 
       <div className="mb-6 rounded-xl border border-border bg-cream px-[18px] py-4">
-        <div className="tnum font-serif text-[30px] font-bold text-maroon">
+        <div className="tnum font-sans text-[30px] font-bold text-maroon">
           {price}
         </div>
         <div className="mt-0.5 text-sm text-text-secondary">{priceNote}</div>

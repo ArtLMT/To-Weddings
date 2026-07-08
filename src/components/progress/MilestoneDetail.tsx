@@ -109,7 +109,7 @@ export function MilestoneDetail({
             ))}
             <div className="mt-1 flex items-center justify-between pt-4">
               <span className="text-base font-bold text-ink">Total</span>
-              <span className="tnum font-serif text-[26px] font-bold text-maroon">
+              <span className="tnum font-sans text-[26px] font-bold text-maroon">
                 {formatMoney(m.amount)}
               </span>
             </div>

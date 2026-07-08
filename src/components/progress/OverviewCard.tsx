@@ -40,7 +40,7 @@ export function OverviewCard({ progressPct, paidTotal, total }: OverviewCardProp
             <span className="text-sm font-medium text-text-secondary">
               Completion progress
             </span>
-            <span className="tnum font-serif text-[28px] font-bold text-maroon">
+            <span className="tnum font-sans text-[28px] font-bold text-maroon">
               {Math.round(animatedProgress)}%
             </span>
           </div>
@@ -57,7 +57,7 @@ export function OverviewCard({ progressPct, paidTotal, total }: OverviewCardProp
               Paid
             </span>
             <span className="tnum text-[15px] font-semibold text-ink">
-              <span className="font-serif text-[26px] font-bold text-success">
+              <span className="font-sans text-[26px] font-bold text-success">
                 {formatMoney(animatedPaid)}
               </span>{" "}
               <span className="text-text-muted">/ {formatMoney(total)}</span>

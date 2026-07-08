@@ -44,7 +44,7 @@ export function PaymentModal({
             <p className="mb-5 text-sm text-text-muted">{m.name}</p>
 
             <div className="mb-5 rounded-xl border border-border bg-cream px-5 py-4">
-              <div className="tnum font-serif text-3xl font-bold text-maroon">
+              <div className="tnum font-sans text-3xl font-bold text-maroon">
                 {formatMoney(m.amount)}
               </div>
             </div>
@@ -103,7 +103,7 @@ export function PaymentModal({
             </div>
 
             <div className="mb-4 text-center">
-              <div className="tnum font-serif text-3xl font-bold text-maroon">
+              <div className="tnum font-sans text-3xl font-bold text-maroon">
                 {formatMoney(m.amount)}
               </div>
               <div className="mt-1 text-sm text-text-secondary">

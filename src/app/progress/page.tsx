@@ -4,7 +4,7 @@ import { ProgressDashboard } from "@/components/progress/ProgressDashboard";
 export default function ProgressPage() {
   return (
     <div className="min-h-screen bg-cream">
-      <Header variant="app" />
+      <Header variant="marketing" />
       <ProgressDashboard />
     </div>
   );

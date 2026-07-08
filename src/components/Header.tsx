@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useState } from "react";
 import { Logo } from "./Logo";
 
 const NAV_LINKS = [
@@ -28,6 +29,7 @@ export function Header({
   user = { name: "Minh & Lan", initials: "ML" },
 }: HeaderProps) {
   const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const chip = (
     <>
@@ -48,7 +50,7 @@ export function Header({
         <Logo size={variant === "app" ? "sm" : "md"} />
 
         {variant === "marketing" ? (
-          <>
+          <div className="flex items-center gap-3 md:gap-8">
             <nav className="hidden md:flex items-center gap-[34px] text-[15px] text-text-secondary">
               {NAV_LINKS.map((link) => (
                 <Link
@@ -64,10 +66,30 @@ export function Header({
                 </Link>
               ))}
             </nav>
+            <button
+              type="button"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-label="Toggle menu"
+              aria-expanded={menuOpen}
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-white text-ink md:hidden"
+            >
+              {menuOpen ? (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <line x1="5" y1="5" x2="19" y2="19" />
+                  <line x1="19" y1="5" x2="5" y2="19" />
+                </svg>
+              ) : (
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <line x1="3" y1="12" x2="21" y2="12" />
+                  <line x1="3" y1="18" x2="21" y2="18" />
+                </svg>
+              )}
+            </button>
             <Link href="/progress" className={userChipClass}>
               {chip}
             </Link>
-          </>
+          </div>
         ) : (
           <div className="flex items-center gap-4">
             <Link href="/" className="text-sm text-text-secondary">
@@ -77,6 +99,25 @@ export function Header({
           </div>
         )}
       </div>
+
+      {variant === "marketing" && menuOpen && (
+        <nav className="flex flex-col gap-1 border-t border-border bg-cream px-4 py-3 md:hidden">
+          {NAV_LINKS.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={() => setMenuOpen(false)}
+              className={`rounded-lg px-3 py-2.5 text-[15px] ${
+                link.href === "/" && pathname === "/"
+                  ? "font-semibold text-maroon"
+                  : "text-text-secondary"
+              }`}
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
+      )}
     </header>
   );
 }

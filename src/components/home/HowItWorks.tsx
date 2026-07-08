@@ -18,7 +18,7 @@ export function HowItWorks() {
               key={st.num}
               className="relative rounded-2xl border border-border bg-white px-[26px] py-[30px]"
             >
-              <div className="mb-4 font-serif text-[44px] font-bold leading-none text-gold">
+              <div className="mb-4 font-sans text-[44px] font-bold leading-none text-gold">
                 {st.num}
               </div>
               <h3 className="m-0 text-[17px] font-semibold leading-[1.4] text-ink">
