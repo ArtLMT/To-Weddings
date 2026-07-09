@@ -87,6 +87,7 @@ export function ProgressDashboard() {
             status: "paid" as const,
             paidDate,
             transactionId: pendingTxId,
+            checklist: m.checklist.map(t => ({ ...t, done: true })),
           };
         }
         if (m.id === payingId + 1 && m.status === "locked") {
