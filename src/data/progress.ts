@@ -31,7 +31,7 @@ export const user: User = {
   weddingId: "TW-WD-0042",
 };
 
-export const STORAGE_KEY = "towedding_progress_state_v2";
+export const STORAGE_KEY = "towedding_progress_state_v3";
 
 /** Every milestone splits the same way: 70% materials, 18% ops, 12% agency fee. */
 function breakdownOf(amount: number, payee: string): Milestone["breakdown"] {
@@ -56,7 +56,7 @@ export const seedMilestones: Milestone[] = [
   {
     id: 1,
     name: "Sign contract & deposit",
-    amount: 24_000_000,
+    amount: 40_000_000,
     status: "paid",
     plannedDate: "01/06/2026",
     paidDate: "01/06/2026",
@@ -65,12 +65,12 @@ export const seedMilestones: Milestone[] = [
       { label: "Sign service contract", done: true },
       { label: "Confirm wedding date & basic concept", done: true },
     ],
-    breakdown: breakdownOf(24_000_000, "ToWeddings Coordination Board"),
+    breakdown: breakdownOf(40_000_000, "ToWeddings Coordination Board"),
   },
   {
     id: 2,
     name: "Finalize concept & design",
-    amount: 12_000_000,
+    amount: 20_000_000,
     status: "paid",
     plannedDate: "20/06/2026",
     paidDate: "22/06/2026",
@@ -79,12 +79,12 @@ export const seedMilestones: Milestone[] = [
       { label: "Approve concept & color palette", done: true },
       { label: "Approve 3D design", done: true },
     ],
-    breakdown: breakdownOf(12_000_000, "Moc Lan Design Studio"),
+    breakdown: breakdownOf(20_000_000, "Moc Lan Design Studio"),
   },
   {
     id: 3,
     name: "Order craft materials",
-    amount: 30_000_000,
+    amount: 48_000_000,
     status: "in_progress",
     plannedDate: "15/07/2026",
     paidDate: null,
@@ -94,12 +94,12 @@ export const seedMilestones: Milestone[] = [
       { label: "Ordered dried flowers", done: true },
       { label: "Waiting for bamboo/rattan (Phu Vinh Craft Village)", done: false },
     ],
-    breakdown: breakdownOf(30_000_000, "Van Phuc Craft Village"),
+    breakdown: breakdownOf(48_000_000, "Van Phuc Craft Village"),
   },
   {
     id: 4,
     name: "Production & decor",
-    amount: 36_000_000,
+    amount: 60_000_000,
     status: "locked",
     plannedDate: "05/08/2026",
     paidDate: null,
@@ -108,12 +108,12 @@ export const seedMilestones: Milestone[] = [
       { label: "Process decorative bamboo/rattan", done: false },
       { label: "Install backdrop & table decor", done: false },
     ],
-    breakdown: breakdownOf(36_000_000, "Phu Vinh Craft Village"),
+    breakdown: breakdownOf(60_000_000, "Phu Vinh Craft Village"),
   },
   {
     id: 5,
     name: "Final rehearsal",
-    amount: 6_000_000,
+    amount: 10_000_000,
     status: "locked",
     plannedDate: "15/08/2026",
     paidDate: null,
@@ -121,12 +121,12 @@ export const seedMilestones: Milestone[] = [
     checklist: [
       { label: "Rehearse program, sound & lighting", done: false },
     ],
-    breakdown: breakdownOf(6_000_000, "ToWeddings Operations Team"),
+    breakdown: breakdownOf(10_000_000, "ToWeddings Operations Team"),
   },
   {
     id: 6,
     name: "Wedding day & handover",
-    amount: 12_000_000,
+    amount: 18_000_000,
     status: "locked",
     plannedDate: "20/08/2026",
     paidDate: null,
@@ -135,7 +135,7 @@ export const seedMilestones: Milestone[] = [
       { label: "Full setup before welcoming guests", done: false },
       { label: "Final handover & acceptance", done: false },
     ],
-    breakdown: breakdownOf(12_000_000, "ToWeddings Operations Team"),
+    breakdown: breakdownOf(18_000_000, "ToWeddings Operations Team"),
   },
 ];
 
