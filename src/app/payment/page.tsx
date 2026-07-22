@@ -8,6 +8,7 @@ import { VnpayBadge } from "@/components/payment/VnpayBadge";
 import { ComparisonTable } from "@/components/payment/ComparisonTable";
 import { StickyActionBar } from "@/components/payment/StickyActionBar";
 import { selectedPackage, fullOption, milestoneOption } from "@/data/payment";
+import {FinanceSupport} from "@/components/payment/FinanceSupport";
 
 type Choice = "full" | "milestone";
 
@@ -45,7 +46,7 @@ export default function PaymentPage() {
           </div>
         </div>
 
-        <div className="mb-10 grid grid-cols-1 md:grid-cols-2 items-start gap-6">
+        <div className="mb-10 grid grid-cols-1 md:grid-cols-2 items-stretch gap-6">
           <PaymentOptionCard
               selected={choice === "full"}
             onSelect={() => setChoice("full")}
@@ -53,6 +54,8 @@ export default function PaymentPage() {
             title={fullOption.title}
             subtitle={fullOption.subtitle}
             price={fullOption.price}
+            originalPrice={fullOption.originalPrice}
+            saveLabel={fullOption.saveLabel}
             priceNote={fullOption.priceNote}
             badge="★ Most chosen"
             benefits={fullOption.benefits}
@@ -73,7 +76,8 @@ export default function PaymentPage() {
 
           />
         </div>
-
+        {/* Add section here for option of asking for finacy help from bank*/}
+          <FinanceSupport />
         <ComparisonTable />
       </div>
 

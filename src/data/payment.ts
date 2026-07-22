@@ -1,35 +1,39 @@
 import { formatMoney } from "@/lib/format";
 
-const TOTAL_AMOUNT = 120_000_000;
-const DEPOSIT_AMOUNT = 24_000_000;
+const BASE_AMOUNT = 196_000_000; // standard price (pay by milestones)
+const FULL_DISCOUNT = 0.03; // 3% off for paying in full
+const FULL_AMOUNT = 190_000_000; // ~3% off the standard price
+const DEPOSIT_AMOUNT = Math.round(BASE_AMOUNT * 0.2); // 20% deposit to start
 
 export const selectedPackage = {
   name: "Rustic Craft Village",
-  total: formatMoney(TOTAL_AMOUNT),
+  total: formatMoney(BASE_AMOUNT),
 };
 
 export const fullOption = {
   icon: "🛡️",
   title: "Pay in full",
   subtitle: "Simple, one-time payment",
-  price: formatMoney(TOTAL_AMOUNT),
+  price: formatMoney(FULL_AMOUNT),
+  originalPrice: formatMoney(BASE_AMOUNT),
+  saveLabel: `Save ${Math.round(FULL_DISCOUNT * 100)}%`,
   priceNote: "100% payment upon contract signing",
   benefits: [
-      "Save 3–5% on your total package",
+      "Save 3% versus the standard price",
       "One payment only—no future payment reminders",
       "Project begins immediately after payment confirmation",
       "Priority scheduling with trusted partner villages",
       "Real-time tracking of every milestone and project cost",
       "Quality guarantee backed by our service agreement",
   ],
-  barLabel: `Pay in full — ${formatMoney(TOTAL_AMOUNT)} upon contract signing`,
+  barLabel: `Pay in full — ${formatMoney(FULL_AMOUNT)} upon contract signing`,
 };
 
 export const milestoneOption = {
   icon: "📊",
   title: "Pay by milestones",
   subtitle: "Money only moves when work is done",
-  price: formatMoney(TOTAL_AMOUNT),
+  price: formatMoney(BASE_AMOUNT),
   priceNote: "divided into 6 acceptance milestones",
   benefits: [
       "Only a 20% deposit to get started",

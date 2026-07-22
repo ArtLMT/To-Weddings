@@ -6,7 +6,7 @@ export function Solutions() {
       <div className="mx-auto max-w-[1180px] px-4 md:px-10 py-[76px]">
         <div className="mb-12 text-center">
           <div className="mb-3 text-sm font-semibold uppercase tracking-[1.5px] text-gold">
-            To Wedding Solutions
+            To Weddings Solutions
           </div>
           <h2 className="font-serif text-[40px] font-semibold text-white">
             We solve every worry

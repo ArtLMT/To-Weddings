@@ -18,7 +18,7 @@ const ibmPlexSans = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "To Wedding — Transparent wedding down to every penny",
+  title: "To Weddings — Transparent wedding down to every penny",
   description:
     "Wedding experience management platform — track progress and cost in real time.",
 };

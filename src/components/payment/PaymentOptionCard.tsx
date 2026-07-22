@@ -7,6 +7,8 @@ type PaymentOptionCardProps = {
   title: string;
   subtitle: string;
   price: string;
+  originalPrice?: string;
+  saveLabel?: string;
   priceNote: string;
   benefits: string[];
   badge?: string;
@@ -20,6 +22,8 @@ export function PaymentOptionCard({
   title,
   subtitle,
   price,
+  originalPrice,
+  saveLabel,
   priceNote,
   benefits,
   badge,
@@ -33,7 +37,7 @@ export function PaymentOptionCard({
       onKeyDown={(e) => {
         if (e.key === "Enter" || e.key === " ") onSelect();
       }}
-      className={`relative cursor-pointer rounded-[18px] border-2 px-8 py-[34px] transition-all duration-150 ease-out ${
+      className={`relative flex h-full cursor-pointer flex-col rounded-[18px] border-2 px-8 py-[34px] transition-all duration-150 ease-out ${
         selected
           ? "border-maroon bg-selected-bg shadow-[0_18px_40px_-20px_rgba(89,23,7,0.4)]"
           : "border-border bg-white shadow-[0_6px_20px_-16px_rgba(60,40,50,0.25)]"
@@ -64,7 +68,25 @@ export function PaymentOptionCard({
 
       <div className="mb-5 text-[15px] text-text-muted">{subtitle}</div>
 
-      <div className="mb-6 rounded-xl border border-border bg-cream px-[18px] py-4">
+      <div
+        className={`mb-6 rounded-xl border px-[18px] py-4 ${
+          originalPrice
+            ? "border-success-border bg-success-bg"
+            : "border-border bg-cream"
+        }`}
+      >
+        {originalPrice && (
+          <div className="mb-1 flex items-center gap-2.5">
+            <span className="tnum text-[15px] text-text-muted line-through">
+              {originalPrice}
+            </span>
+            {saveLabel && (
+              <span className="rounded-full bg-success px-2.5 py-0.5 text-xs font-bold text-white">
+                {saveLabel}
+              </span>
+            )}
+          </div>
+        )}
         <div className="tnum font-sans text-[30px] font-bold text-maroon">
           {price}
         </div>
@@ -84,7 +106,7 @@ export function PaymentOptionCard({
         ))}
       </div>
 
-      {footer && <div className="mt-6">{footer}</div>}
+      {footer && <div className="mt-auto pt-6">{footer}</div>}
     </div>
   );
 }

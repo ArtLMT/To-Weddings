@@ -47,7 +47,7 @@ export function Header({
           variant === "app" ? "max-w-[1240px]" : "max-w-[1180px]"
         }`}
       >
-        <Logo size={variant === "app" ? "sm" : "md"} />
+        <Logo size={variant === "app" ? "md" : "lg"} />
 
         {variant === "marketing" ? (
           <div className="flex items-center gap-3 md:gap-8">
