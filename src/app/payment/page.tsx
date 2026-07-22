@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Header } from "@/components/Header";
 import { PaymentOptionCard } from "@/components/payment/PaymentOptionCard";
 import { MiniMilestonePreview } from "@/components/payment/MiniMilestonePreview";
-import { VnpayBadge } from "@/components/payment/VnpayBadge";
+import { PaymentPartners } from "@/components/payment/PaymentPartners";
 import { ComparisonTable } from "@/components/payment/ComparisonTable";
 import { StickyActionBar } from "@/components/payment/StickyActionBar";
 import { selectedPackage, fullOption, milestoneOption } from "@/data/payment";
@@ -59,7 +59,7 @@ export default function PaymentPage() {
             priceNote={fullOption.priceNote}
             badge="★ Most chosen"
             benefits={fullOption.benefits}
-            footer={<VnpayBadge />}
+            footer={<PaymentPartners />}
           />
           <PaymentOptionCard
             selected={choice === "milestone"}
@@ -72,7 +72,7 @@ export default function PaymentPage() {
             priceNote={milestoneOption.priceNote}
             benefits={milestoneOption.benefits}
             // footer={<MiniMilestonePreview />}
-              footer={<VnpayBadge />}
+              footer={<PaymentPartners />}
 
           />
         </div>

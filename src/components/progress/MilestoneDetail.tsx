@@ -122,7 +122,7 @@ export function MilestoneDetail({
               ✓ Paid {m.paidDate}
             </div>
             <div className="text-sm text-text-secondary">
-              TX ID: {m.transactionId} — VNPAY (simulator)
+              TX ID: {m.transactionId} — VNPAY
             </div>
             <div className="mt-1 text-sm text-text-secondary">
               Disbursed: {formatMoney(materials.amount)} → {materials.payee}
